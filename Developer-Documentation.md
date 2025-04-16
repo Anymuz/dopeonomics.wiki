@@ -559,7 +559,7 @@ The React app entry point. Mounts the main `App` component inside the DOM root a
 
 ---
 
-### LocalStorage Keys
+## 4. Storage Keys
 
 #### dopey_productionPlans
 
@@ -607,38 +607,3 @@ Current selected strain view (id and mode).
 
 **Description**  
 Stores custom pricing parameters like basePrice and modifiers.
-
-## 4. Storage Keys
-
-#### `dopey_productionPlans`
-> **Description**  
-Array of all production plans, including full structure with ingredients, steps, costs, effects, and status tracking.
-
-#### `dopey_supplies`
-> **Description**  
-Object storing counts and types of available seeds, ingredients, and packaging materials.
-
-#### `dopey_crewMembers`
-> **Description**  
-Stores crew roles like botanist, cleaner, handler, and chemist as numerical values.
-
-#### `dopey_dealers`
-> **Description**  
-Dealer metadata including region assignment and performance metrics.
-
-#### `dopey_salesHistory`
-> **Description**  
-Log of past sales including quantities, pricing, and timestamps.
-
-#### `dopey_dealerTransactions`
-> **Description**  
-Transaction logs linked to dealer IDs and quantities sold.
-
-#### `dopey_strainView`
-> **Description**  
-Current selected strain view (id and mode).
-
-#### `dopey_priceSettings`
-> **Description**  
-Stores custom pricing parameters like basePrice and modifiers.
-
