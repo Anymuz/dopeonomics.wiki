@@ -1,4 +1,3 @@
-
 # Dopeonomics Developer Manual
 
 ## Table of Contents
