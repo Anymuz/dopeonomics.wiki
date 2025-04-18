@@ -1,4 +1,4 @@
-# Dopeonomics Wiki Contents
+## Dopeonomics Wiki Contents
 
 - [Home](Home)
 - [Developer Documentation](./1-Developer-Documentation)
