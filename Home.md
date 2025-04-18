@@ -1,4 +1,4 @@
-# Welcome to the Dopeonomics Wiki
+## Welcome to the Dopeonomics Wiki
 
 This wiki is your hub for all technical documentation and development planning for **Dopeonomics**, a companion system designed to enhance gameplay and strategic planning for the game *Schedule 1*.
 
