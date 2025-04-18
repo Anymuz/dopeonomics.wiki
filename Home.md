@@ -5,7 +5,7 @@ This wiki is your hub for all technical documentation and development planning f
 ## Contents
 
 - [Developer Documentation](./Developer-Documentation)
-- [Development Roadmap](./Dopeonomics-Project-Planning-Final-Refined)
+- [Development Roadmap](./Project-Planning)
 - [Component Breakdown](./Component-Breakdown)
 - [Data Flow and Storage](./Data-Flow-and-Storage)
 - [Growth System Design](./Growth-System-Design)
