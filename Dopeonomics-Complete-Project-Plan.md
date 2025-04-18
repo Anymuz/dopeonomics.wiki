@@ -1,5 +1,3 @@
-# Dopeonomics Complete Project Planning with Iterations
-
 # Work Categories
 
 **Refactor**: Code restructuring for readability, modularity, or performance. No new features.
@@ -11,7 +9,7 @@
 **Tech Debt**: Maintenance tasks to address shortcuts or non-ideal code patterns.
 
 **Docs & Tests**: Improvements to documentation, manuals, or automated test coverage.
-## Iteration 1: Core Architecture & Stability
+## Iteration 1: Core Infrastructure + Critical Bugs
 
 ### Convert productionPlans to use GameStore
 
@@ -102,22 +100,7 @@ Ensure full wipe of all known keys from localStorage on reset.
 - [ ] Add fallback wipe routine
 
 ---
-
-### Plan cards re-expand unexpectedly after update
-
-**Category:** Bug  
-**Status:** Pending
-
-**Description:**  
-Fix bug where collapsing state of cards resets after plan update.
-
-**Subtasks:**
-- [ ] Reproduce scenario
-- [ ] Isolate expand/collapse logic
-- [ ] Retain expand state after updates
-
----
-## Iteration 2: Grow System & Boosters Foundation
+## Iteration 2: Base Planning Setup
 
 ### Add Base Strain Definitions
 
@@ -185,20 +168,21 @@ Add Speedgrow as a booster that reduces grow time per plan. Should appear in UI 
 
 ---
 
-### Ensure Weed-Specific Growth Logic Is Encapsulated
+### Plan cards re-expand unexpectedly after update
 
-**Category:** Backlog  
+**Category:** Bug  
 **Status:** Pending
 
 **Description:**  
-Make sure logic for plant-based growth and soil tiers is only applied to drugType === 'weed'.
+Fix bug where collapsing state of cards resets after plan update.
 
 **Subtasks:**
-- [ ] Wrap grow/soil logic in weed-only conditionals
-- [ ] Ensure compatibility for future drug types
+- [ ] Reproduce scenario
+- [ ] Isolate expand/collapse logic
+- [ ] Retain expand state after updates
 
 ---
-## Iteration 3: Supply-Driven Planning
+## Iteration 3: Advanced Planning Features
 
 ### Enable Ingredient Requirement Checks Before Planning
 
@@ -229,17 +213,18 @@ Allow plans to use both packaging types. Ensure jars only accept full units (e.g
 
 ---
 
-### Remove Packaging Selection from Create Strain
+### Create Plant Management Tab
 
 **Category:** Backlog  
 **Status:** Pending
 
 **Description:**  
-Refactor to eliminate packaging type from strain creation menu. Packaging is defined during production plan only.
+Add a UI tab to manage plants, their growing conditions, and remaining soil value. Each grow affects soil, light, and water usage.
 
 **Subtasks:**
-- [ ] Remove packaging type from strain UI
-- [ ] Add packaging to plan builder interface
+- [ ] Add table of plant setups
+- [ ] Track soil usage per slot
+- [ ] Allow clearing/cleaning of used soil
 
 ---
 
@@ -257,38 +242,35 @@ Each plan should require explicit harvest steps to be marked complete. Yield sho
 - [ ] Log harvest yields with treatment modifiers
 
 ---
-## Iteration 4: Grow Management & Tracking
 
-### Create Plant Management Tab
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Add a UI tab to manage plants, their growing conditions, and remaining soil value. Each grow affects soil, light, and water usage.
-
-**Subtasks:**
-- [ ] Add table of plant setups
-- [ ] Track soil usage per slot
-- [ ] Allow clearing/cleaning of used soil
-
----
-
-### Allow Inventory Loss Logging (e.g. Arrests)
+### Remove Packaging Selection from Create Strain
 
 **Category:** Backlog  
 **Status:** Pending
 
 **Description:**  
-Enable players to log manual inventory losses. Specify amount, reason, and date. Reflect deduction in total inventory.
+Refactor to eliminate packaging type from strain creation menu. Packaging is defined during production plan only.
 
 **Subtasks:**
-- [ ] Add loss entry form
-- [ ] Mark inventory type and value lost
-- [ ] Log reason and attach timestamp
+- [ ] Remove packaging type from strain UI
+- [ ] Add packaging to plan builder interface
 
 ---
-## Iteration 5: Inventory Logistics & Dealer Flow
+
+### Ensure Weed-Specific Growth Logic Is Encapsulated
+
+**Category:** Backlog  
+**Status:** Pending
+
+**Description:**  
+Make sure logic for plant-based growth and soil tiers is only applied to drugType === 'weed'.
+
+**Subtasks:**
+- [ ] Wrap grow/soil logic in weed-only conditionals
+- [ ] Ensure compatibility for future drug types
+
+---
+## Iteration 4: Inventory and Distribution Overhaul
 
 ### Move Stock Assignment to Dealers Under Crew Tab
 
@@ -302,6 +284,20 @@ Transfer all distribution and dealer assignments to the Crew tab. Track drug for
 - [ ] Remove dealer distribution from planning tab
 - [ ] Add assignment UI under Crew tab
 - [ ] Log payout and amount sold by dealer
+
+---
+
+### Allow Optional Packaging Station (future)
+
+**Category:** Backlog  
+**Status:** Pending
+
+**Description:**  
+Prepare structure for a future packaging station where raw drugs can be packaged manually before assigning to dealers or player inventory.
+
+**Subtasks:**
+- [ ] Design packaging interface structure
+- [ ] Integrate with inventory flow
 
 ---
 
@@ -335,20 +331,21 @@ Track which products are selling best through each dealer. Log average daily vol
 
 ---
 
-### Allow Optional Packaging Station (future)
+### Allow Inventory Loss Logging (e.g. Arrests)
 
 **Category:** Backlog  
 **Status:** Pending
 
 **Description:**  
-Prepare structure for a future packaging station where raw drugs can be packaged manually before assigning to dealers or player inventory.
+Enable players to log manual inventory losses. Specify amount, reason, and date. Reflect deduction in total inventory.
 
 **Subtasks:**
-- [ ] Design packaging interface structure
-- [ ] Integrate with inventory flow
+- [ ] Add loss entry form
+- [ ] Mark inventory type and value lost
+- [ ] Log reason and attach timestamp
 
 ---
-## Iteration 6: Finance, Deals, and Customers
+## Iteration 5: Financial and Sales Enhancements
 
 ### Add General Expenses Log
 
@@ -362,21 +359,6 @@ Create an interface for logging untracked general expenses like storage purchase
 - [ ] Add manual expense entry form
 - [ ] Differentiate from ingredient/package purchases
 - [ ] Log history by date
-
----
-
-### Fix Cost Field in Personal Sales
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Bug where personal sale cost field does not update properly. Also, allow better entry of free samples and sales at loss.
-
-**Subtasks:**
-- [ ] Fix sale price UI updates
-- [ ] Allow sample entry logic
-- [ ] Verify profit calculation accuracy
 
 ---
 
@@ -394,6 +376,23 @@ Create a planner tab to log upcoming customer deals. Input date, quantity, price
 - [ ] Enable quick jump to production
 
 ---
+
+### Fix Cost Field in Personal Sales
+
+**Category:** Backlog  
+**Status:** Pending
+
+**Description:**  
+Bug where personal sale cost field does not update properly. Also, allow better entry of free samples and sales at loss.
+
+**Subtasks:**
+- [ ] Fix sale price UI updates
+- [ ] Allow sample entry logic
+- [ ] Verify profit calculation accuracy
+
+---
+## Iteration 6: Customer Insights and UX Polish
+
 ## Other Backlog Items
 
 ### Add Type Validation to StorageService
