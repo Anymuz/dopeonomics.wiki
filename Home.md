@@ -12,7 +12,7 @@ This wiki is your hub for all technical documentation and development planning f
 - [Sales and Distribution Flow](./Sales-Distribution)
 - [Game Architecture Overview](./Game-Architecture-Overview)
 
-## 📌 Project Overview
+## Project Overview
 
 **Dopeonomics** is a standalone planning and simulation tool intended for use alongside *Schedule 1*.  
 It supports decision-making, inventory tracking, sales planning, and gameplay strategy through interactive, data-driven interfaces.
