@@ -1,10 +1,10 @@
-### Dopeonomics Wiki
+### Dopeonomics Wiki Contents
 
 - [Home](Home)
-- [Developer Documentation](2-Developer-Documentation)
-- [Development Roadmap](3-Dopeonomics-Project-Planning-Final-Refined)
-- [Component Breakdown](4-Component-Breakdown)
-- [Data Flow and Storage](4-Data-Flow-and-Storage)
-- [Growth System Design](5-Growth-System-Design)
-- [Sales and Distribution Flow](6-Sales-Distribution)
-- [Architecture Overview](7-Architecture-Overview)
+- [Developer Documentation](./1-Developer-Documentation)
+- [Game Architecture Overview](./2-Architecture-Overview)
+- [Development Roadmap](./3-Development-Roadmap)
+- [Component Breakdown](./4-Component-Breakdown)
+- [Data Flow and Storage](./5-Data-Flow-and-Storage)
+- [Growth System Design](./6-Growth-System-Design)
+- [Sales and Distribution Flow](./7-Sales-Distribution)
