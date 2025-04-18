@@ -1,5 +1,3 @@
-# Dopeonomics Developer Manual
-
 ## Table of Contents
 - [1. Introduction](#1-introduction)
 - [2. UML Diagrams](#2-uml-diagrams)
