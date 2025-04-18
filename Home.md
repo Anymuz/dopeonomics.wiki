@@ -2,15 +2,15 @@
 
 This wiki is your hub for all technical documentation and development planning for **Dopeonomics**, a companion system designed to enhance gameplay and strategic planning for the game *Schedule 1*.
 
-## 📂 Contents
+## Contents
 
-- [🛠 Developer Documentation](./Developer-Documentation)
-- [📘 Development Roadmap](./Dopeonomics-Project-Planning-Final-Refined)
-- [📦 Component Breakdown](./Component-Breakdown)
-- [📊 Data Flow and Storage](./Data-Flow-and-Storage)
-- [🪴 Growth System Design](./Growth-System-Design)
-- [🚚 Sales and Distribution Flow](./Sales-Distribution)
-- [🧱 Game Architecture Overview](./Game-Architecture-Overview)
+- [Developer Documentation](./Developer-Documentation)
+- [Development Roadmap](./Dopeonomics-Project-Planning-Final-Refined)
+- [Component Breakdown](./Component-Breakdown)
+- [Data Flow and Storage](./Data-Flow-and-Storage)
+- [Growth System Design](./Growth-System-Design)
+- [Sales and Distribution Flow](./Sales-Distribution)
+- [Game Architecture Overview](./Game-Architecture-Overview)
 
 ## 📌 Project Overview
 
