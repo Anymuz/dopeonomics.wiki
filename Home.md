@@ -5,12 +5,12 @@ This wiki is your hub for all technical documentation and development planning f
 ## Contents
 
 - [Developer Documentation](./1-Developer-Documentation)
-- [Development Roadmap](./2-Development-Roadmap)
-- [Component Breakdown](./3-Component-Breakdown)
-- [Data Flow and Storage](./4-Data-Flow-and-Storage)
-- [Growth System Design](./5-Growth-System-Design)
-- [Sales and Distribution Flow](./6-Sales-Distribution)
-- [Game Architecture Overview](./7-Game-Architecture-Overview)
+- [Game Architecture Overview](./2-Architecture-Overview)
+- [Development Roadmap](./3-Development-Roadmap)
+- [Component Breakdown](./4-Component-Breakdown)
+- [Data Flow and Storage](./5-Data-Flow-and-Storage)
+- [Growth System Design](./6-Growth-System-Design)
+- [Sales and Distribution Flow](./7-Sales-Distribution)
 
 ## Project Overview
 
