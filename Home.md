@@ -1,6 +1,6 @@
 ## Welcome to the Dopeonomics Wiki
 
-This wiki is your hub for all technical documentation and development planning for **Dopeonomics**, originally conceptualised and created by https://github.com/fustahson-lab/dopeonomics/commits?author=fustahson, it is a companion system designed to enhance gameplay and strategic planning for the game *Schedule 1*.
+This wiki is your hub for all technical documentation and development planning for **Dopeonomics**, originally conceptualised and created by [Fustashon](https://github.com/fustahson-lab/dopeonomics/commits?author=fustahson), it is a companion system designed to enhance gameplay and strategic planning for the game *Schedule 1*.
 
 ## Contents
 
