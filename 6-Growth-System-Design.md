@@ -1,6 +1,6 @@
-This section will define the grow mechanics used in Dopeonomics, particularly for planning alongside *Schedule 1*.
+This section will define the grow mechanics used in Dopeonomics, particularly for planning alongside *Schedule 1*. Weed-type strains require a full grow cycle simulation. This page outlines plant logic, soil usage, and boosters.
 
-## 🌱 Planned Features
+## Planned Features
 
 - Soil Tier System (Tiers 1–3, with use-limited growth cycles)
 - Boosters:
@@ -9,7 +9,12 @@ This section will define the grow mechanics used in Dopeonomics, particularly fo
   - Speedgrow (reduced time-to-harvest)
 - Growth planning using assigned plants, soil slots, and boosters
 
+## Growth Phase (coming soon)
 
-## ⏳ Coming Soon
+- Boosts yield and quality
+- Soil use is tracked per station
+- Harvest is separate from plan creation
+
+## Coming Soon
 
 Detailed UI logic, data schema, and integration examples for growth planning.
