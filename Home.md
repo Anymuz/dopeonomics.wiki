@@ -27,7 +27,7 @@ The system is being refactored to use centralized state management (`GameStore`)
 - [Data Flow and Storage](./5-Data-Flow-and-Storage)
 - [Growth System Design](./6-Growth-System-Design)
 - [Sales and Distribution Flow](./7-Sales-Distribution)
-- [8 - Development Iterations](./8-Development-Iterations)
+- [Development Iterations](./8-Development-Iterations)
 
 ### Project Overview
 
