@@ -52,17 +52,15 @@ These are loaded and saved manually via `storageService.js`. Future refactor wil
 ## Roadmap
 
 - Refactor to `GameStore` for core systems
+- Visual stats for sales, revenue, dealer output
 - Modular supply and packaging logic
 - Introduce customer tracking, deal planner
-- Visual stats for sales, revenue, dealer output
 
 ---
 
 ## Contribution / Workflow
 
-This project originated from a fork of an existing repo and is evolving with community-driven development in mind.
-
-
+This project originated from a fork of an existing repo and is evolving with respect to the original creators in mind.
 
 - Issues are grouped by **iterations**
 - Each feature or fix is developed in a dedicated `feat/*` branch
