@@ -1,4 +1,4 @@
-# Work Categories
+## Work Categories
 
 **Refactor**: Code restructuring for readability, modularity, or performance. No new features.
 
