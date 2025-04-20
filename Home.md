@@ -6,6 +6,17 @@ Welcome to the development wiki for **Dopeonomics**, a strategic planning interf
 
 The system is being refactored to use centralized state management (`GameStore`), a robust supply and growth simulation, and modern dealer/customer tracking.
 
+### Iteration Overview
+
+| Iteration | Focus |
+|----------|-------|
+| 1 | Core architecture, base strains, booster logic (PGA, Fertilizer, Speedgrow) |
+| 2 | Dealer assignment, inventory logs, personal sales |
+| 3 | Packaging overhaul, supply tracking, validation |
+| 4 | Grow logic, plant management, harvest workflow |
+| 5 | Customer system, financials, deal planning |
+
+---
 
 ### Contents
 
