@@ -1,18 +1,23 @@
-A technical breakdown of how game data is structured, stored, and managed.
+This page maps where data is stored and how it's passed between components and persistence.
 
-## 📦 Current Storage (LocalStorage)
+## Inputs
 
-- `productionPlans`
-- `playerSupplies`
-- `dailySales`
-- `dealerTransactions`
+- User creates/edit strains via `StrainCreator.js`
+- Purchases via `SupplyManagementTab`
 
-## 🔄 Upcoming Refactors
+## Central Store
 
-- Shift to `GameStore` for centralized state
-- Type validation and schema-safe loads/saves
-- Refactored `storageService.js` abstraction
+- `GameStore` stores:
+  - `productionPlans`
+  - `dailySales`
+  - `dealerTransactions`
+  - `supplies`
+  - `settings`
 
-## ⏳ Coming Soon
+## Persistence
 
-Updated UML and data mapping diagrams once refactor is complete.
+- LocalStorage keys:
+  - `dopeonomics_production_plans`
+  - `dopeonomics_dealer_transactions`
+  - `dopeonomics_daily_sales`
+  - `dopeonomics_supplies`
