@@ -9,6 +9,7 @@ This section will define the grow mechanics used in Dopeonomics, particularly fo
   - Speedgrow (reduced time-to-harvest)
 - Growth planning using assigned plants, soil slots, and boosters
 
+
 ## ⏳ Coming Soon
 
 Detailed UI logic, data schema, and integration examples for growth planning.
