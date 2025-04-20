@@ -9,6 +9,7 @@
 **Tech Debt**: Maintenance tasks to address shortcuts or non-ideal code patterns.
 
 **Docs & Tests**: Improvements to documentation, manuals, or automated test coverage.
+
 ## Iteration 1: Core Infrastructure + Critical Bugs
 
 ### Convert productionPlans to use GameStore
@@ -17,7 +18,7 @@
 **Status:** Pending
 
 **Description:**  
-Refactor the handling of productionPlans to interact directly with GameStore and no longer rely on lifted state.
+Refactor the handling of `productionPlans` to interact directly with `GameStore` and no longer rely on lifted state.
 
 **Subtasks:**
 - [ ] Replace lifted state with GameStore hook
@@ -32,12 +33,27 @@ Refactor the handling of productionPlans to interact directly with GameStore and
 **Status:** Pending
 
 **Description:**  
-Update SupplyManagementTab to consume and update supply data via the new GameStore structure.
+Update `SupplyManagementTab` to consume and update supply data via the new `GameStore` structure.
 
 **Subtasks:**
-- [ ] Replace useState with useGameStore
+- [ ] Replace `useState` with `useGameStore`
 - [ ] Ensure real-time supply syncing
 - [ ] Test purchase interactions
+
+---
+
+### Document custom useGameStore usage in README
+
+**Category:** Docs & Tests  
+**Status:** Pending
+
+**Description:**  
+Add a usage example and explanation of the new `useGameStore` hook in the project README.
+
+**Subtasks:**
+- [ ] Write `useGameStore` setup steps
+- [ ] Include code example for common usage
+- [ ] Link to `GameStore` initialization guide
 
 ---
 
@@ -47,7 +63,7 @@ Update SupplyManagementTab to consume and update supply data via the new GameSto
 **Status:** Pending
 
 **Description:**  
-Introduce schema validation or type checks when loading data from StorageService.
+Introduce schema validation or type checks when loading data from `StorageService`.
 
 **Subtasks:**
 - [ ] Define expected structure for each storage key
@@ -66,23 +82,8 @@ Move constants into separate dedicated files/modules to improve maintainability 
 
 **Subtasks:**
 - [ ] Identify constant groups
-- [ ] Create seedConstants.js and ingredientConstants.js
+- [ ] Create `seedConstants.js` and `ingredientConstants.js`
 - [ ] Refactor imports to use new modules
-
----
-
-### Document custom useGameStore usage in README
-
-**Category:** Docs & Tests  
-**Status:** Pending
-
-**Description:**  
-Add a usage example and explanation of the new useGameStore hook in the project README.
-
-**Subtasks:**
-- [ ] Write useGameStore setup steps
-- [ ] Include code example for common usage
-- [ ] Link to GameStore initialization guide
 
 ---
 
@@ -92,41 +93,42 @@ Add a usage example and explanation of the new useGameStore hook in the project 
 **Status:** Pending
 
 **Description:**  
-Ensure full wipe of all known keys from localStorage on reset.
+Ensure full wipe of all known keys from `localStorage` on reset.
 
 **Subtasks:**
-- [ ] List all relevant localStorage keys
+- [ ] List all relevant `localStorage` keys
 - [ ] Ensure each is cleared on reset
 - [ ] Add fallback wipe routine
 
 ---
+
 ## Iteration 2: Base Planning Setup
 
 ### Add Base Strain Definitions
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Add foundational strains (OG Kush, Sour Diesel, Blue Dream, Girl Scout Cookies) to straindata.js. Each strain should include tier, yield, and grow time values without additional ingredients.
+Add foundational strains (OG Kush, Sour Diesel, Blue Dream, Girl Scout Cookies) to `straindata.js`. Each strain should include tier, yield, and grow time values without additional ingredients.
 
 **Subtasks:**
-- [ ] Add OG Kush, Sour Diesel, Blue Dream, Girl Scout Cookies to straindata.js
-- [ ] Ensure each includes tier, yield, and growTime fields
-- [ ] Leave ingredients field empty
+- [ ] Add OG Kush, Sour Diesel, Blue Dream, Girl Scout Cookies to `straindata.js`
+- [ ] Ensure each includes `tier`, `yield`, and `growTime` fields
+- [ ] Leave `ingredients` field empty
 
 ---
 
 ### Integrate PGA Booster Logic
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
 Allow optional use of PGA during grow planning to increase yield by 20%. Deduct from supplies and include in cost-per-bud calculations.
 
 **Subtasks:**
-- [ ] Add PGA toggle to ProductionPlanningTab
+- [ ] Add PGA toggle to `ProductionPlanningTab`
 - [ ] Apply 20% yield boost per plant if PGA is used and available
 - [ ] Deduct 1 PGA per plant from inventory
 - [ ] Add PGA to supply list and purchase logic (cost: 30)
@@ -137,7 +139,7 @@ Allow optional use of PGA during grow planning to increase yield by 20%. Deduct 
 
 ### Integrate Fertilizer Logic
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
@@ -154,7 +156,7 @@ Add Fertilizer as a grow booster that improves plant quality (future feature) an
 
 ### Integrate Speedgrow Logic
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
@@ -174,7 +176,7 @@ Add Speedgrow as a booster that reduces grow time per plan. Should appear in UI 
 **Status:** Pending
 
 **Description:**  
-Fix bug where collapsing state of cards resets after plan update.
+Fix bug where collapsing state of cards resets after a plan is updated.
 
 **Subtasks:**
 - [ ] Reproduce scenario
@@ -182,11 +184,12 @@ Fix bug where collapsing state of cards resets after plan update.
 - [ ] Retain expand state after updates
 
 ---
+
 ## Iteration 3: Advanced Planning Features
 
 ### Enable Ingredient Requirement Checks Before Planning
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
@@ -200,384 +203,219 @@ Prevent users from marking steps complete unless they have the required supplies
 
 ### Support Mixed Packaging (Baggies + Jars) in Plans
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Allow plans to use both packaging types. Ensure jars only accept full units (e.g. 5 buds).
+Allow plans to use both packaging types. Ensure jars only accept full units (e.g. 5 buds). Validate against jar constraints and log packaging breakdown.
 
 **Subtasks:**
-- [ ] Allow packaging split input
-- [ ] Validate jar integrity rules
-- [ ] Update packaging cost calculations
+- [ ] Allow packaging split input in plan builder
+- [ ] Validate jar rules (5 buds per jar minimum)
+- [ ] Update packaging cost and supply calculations
+- [ ] Log packaging allocation for each plan
 
 ---
 
 ### Create Plant Management Tab
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Add a UI tab to manage plants, their growing conditions, and remaining soil value. Each grow affects soil, light, and water usage.
+Add a UI tab to manage individual plants, including location, soil tier, lamp type, and remaining soil usage. Display setup costs and enforce availability when planning grows.
 
 **Subtasks:**
-- [ ] Add table of plant setups
-- [ ] Track soil usage per slot
-- [ ] Allow clearing/cleaning of used soil
+- [ ] Add table listing all plant setups
+- [ ] Track soil tier and remaining uses
+- [ ] Record lamp and container configuration
+- [ ] Add button to clear used soil manually
+- [ ] Integrate selection of plants into planning process
 
 ---
 
 ### Split Harvesting Into Separate Plan Steps
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Each plan should require explicit harvest steps to be marked complete. Yield should not be added to inventory until harvested.
+Separate the harvest process into its own confirmation step. Prevent drugs from being added to inventory until harvesting is explicitly marked complete.
 
 **Subtasks:**
-- [ ] Add harvest button to ready plans
-- [ ] Separate raw drug allocation from grow completion
-- [ ] Log harvest yields with treatment modifiers
+- [ ] Add "Harvest Plan" step for completed grow
+- [ ] Disallow inventory update until harvest is confirmed
+- [ ] Include yield summary and treatment impact in harvest screen
+- [ ] Record timestamp of each harvest
 
 ---
 
 ### Remove Packaging Selection from Create Strain
 
-**Category:** Backlog  
+**Category:** Refactor  
 **Status:** Pending
 
 **Description:**  
-Refactor to eliminate packaging type from strain creation menu. Packaging is defined during production plan only.
+Packaging type should not be selected during strain creation. Instead, it will be specified during the planning phase for flexibility and modularity.
 
 **Subtasks:**
-- [ ] Remove packaging type from strain UI
-- [ ] Add packaging to plan builder interface
+- [ ] Remove packaging option from strain creation modal
+- [ ] Ensure packaging selection occurs only in planning UI
+- [ ] Migrate any existing data structures affected
 
 ---
 
 ### Ensure Weed-Specific Growth Logic Is Encapsulated
 
-**Category:** Backlog  
+**Category:** Bug  
 **Status:** Pending
 
 **Description:**  
-Make sure logic for plant-based growth and soil tiers is only applied to drugType === 'weed'.
+Restrict soil tiers, plant boosts, and grow logic to only apply to `drugType === 'weed'`. Prevent logic leaks into other drug types as more are added in future.
 
 **Subtasks:**
-- [ ] Wrap grow/soil logic in weed-only conditionals
-- [ ] Ensure compatibility for future drug types
+- [ ] Add type checks to each growth-modifying function
+- [ ] Add tests or logging to verify weed-specific behavior
+- [ ] Confirm other drug types bypass weed logic safely
 
 ---
 ## Iteration 4: Inventory and Distribution Overhaul
 
 ### Move Stock Assignment to Dealers Under Crew Tab
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Transfer all distribution and dealer assignments to the Crew tab. Track drug form, packaging method, and quantity.
+Transfer all distribution and dealer assignments to the Crew tab. Track which dealer receives which product and how much. Ensure drugs are deducted from inventory at time of assignment.
 
 **Subtasks:**
-- [ ] Remove dealer distribution from planning tab
-- [ ] Add assignment UI under Crew tab
-- [ ] Log payout and amount sold by dealer
+- [ ] Remove dealer assignment from ProductionPlanningTab
+- [ ] Add dealer assignment UI to Crew tab
+- [ ] Enable assigning drugs and packaging from inventory
+- [ ] Deduct assigned items from inventory immediately
+- [ ] Allow manual logging of sales and money collection
 
 ---
 
 ### Allow Optional Packaging Station (future)
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Prepare structure for a future packaging station where raw drugs can be packaged manually before assigning to dealers or player inventory.
+Lay the foundation for a future UI that allows packaging raw drugs manually before assigning them to dealers or selling personally.
 
 **Subtasks:**
-- [ ] Design packaging interface structure
-- [ ] Integrate with inventory flow
+- [ ] Create a stubbed packaging UI section
+- [ ] Allow moving raw drug inventory into packaged form
+- [ ] Record packaging method and units created
+- [ ] Store packaging costs and validate inventory match
 
 ---
 
 ### Track Dealer & Personal Sales Logs Separately
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Record sale logs for each dealer and the player separately. Log time, price, profit, strain, packaging used.
+Create separate logs for dealer vs player sales. Track packaging, profit, price, and strain per entry. Support samples and sales at zero price.
 
 **Subtasks:**
-- [ ] Log individual dealer sales
-- [ ] Support samples and zero-price entries
-- [ ] Display daily/total summaries
+- [ ] Store personal sales with detailed log
+- [ ] Track dealer sales separately
+- [ ] Add fields for quantity, packaging, income, cost, and profit
+- [ ] Tag entries as "sample", "sale", or "loss"
+- [ ] Allow manual correction or deletion
 
 ---
 
 ### Track Dealer Product Stats Over Time
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Track which products are selling best through each dealer. Log average daily volume, earnings, and preferred packaging.
+Track product performance by dealer over time. Show most frequently sold items, average sale price, and average daily volumes to support player strategy.
 
 **Subtasks:**
-- [ ] Track product performance per dealer
-- [ ] Display top products and trends
-- [ ] Log packaging types
+- [ ] Log each sale with timestamp and dealer reference
+- [ ] Calculate and display average daily sales per strain
+- [ ] Display preferred packaging types per dealer
+- [ ] Generate reports by dealer or strain
 
 ---
 
 ### Allow Inventory Loss Logging (e.g. Arrests)
 
-**Category:** Backlog  
+**Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Enable players to log manual inventory losses. Specify amount, reason, and date. Reflect deduction in total inventory.
+Allow players to log losses (e.g. confiscation, spoilage). This includes amount lost, type of item, and cause.
 
 **Subtasks:**
-- [ ] Add loss entry form
-- [ ] Mark inventory type and value lost
-- [ ] Log reason and attach timestamp
-
----
-## Iteration 5: Financial and Sales Enhancements
-
-### Add General Expenses Log
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Create an interface for logging untracked general expenses like storage purchases or gear.
-
-**Subtasks:**
-- [ ] Add manual expense entry form
-- [ ] Differentiate from ingredient/package purchases
-- [ ] Log history by date
-
----
-
-### Implement Deal Planning Interface
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Create a planner tab to log upcoming customer deals. Input date, quantity, price, and product.
-
-**Subtasks:**
-- [ ] Warn if deal exceeds inventory
-- [ ] Display current and post-deal stock estimates
-- [ ] Enable quick jump to production
+- [ ] Add form to log lost inventory
+- [ ] Include fields for quantity, item type, and reason
+- [ ] Deduct lost quantity from inventory immediately
+- [ ] Store logs for review and export
 
 ---
 
 ### Fix Cost Field in Personal Sales
 
-**Category:** Backlog  
+**Category:** Bug  
 **Status:** Pending
 
 **Description:**  
-Bug where personal sale cost field does not update properly. Also, allow better entry of free samples and sales at loss.
+Fix issue where sale price and cost do not update correctly in the personal sales form. Ensure free samples and loss tracking are also supported.
 
 **Subtasks:**
-- [ ] Fix sale price UI updates
-- [ ] Allow sample entry logic
-- [ ] Verify profit calculation accuracy
+- [ ] Fix cost input binding in form
+- [ ] Add support for sample entry (zero-price)
+- [ ] Validate UI and backend values
+- [ ] Confirm profit/loss calculations are accurate
 
 ---
+
+## Iteration 5: Financial and Sales Enhancements
+
+### Add General Expenses Log
+
+**Category:** Feature  
+**Status:** Pending
+
+**Description:**  
+Create a UI for logging business-related expenses that aren’t tied to ingredient or packaging purchases. This supports better profit tracking and planning.
+
+**Subtasks:**
+- [ ] Add form for manual expense entry
+- [ ] Include fields for date, category, and amount
+- [ ] Separate from other inventory purchases
+- [ ] Display expense logs in a scrollable history view
+- [ ] Calculate cumulative expense totals
+
+---
+
+### Implement Deal Planning Interface
+
+**Category:** Feature  
+**Status:** Pending
+
+**Description:**  
+Enable players to log future customer deals. This allows for inventory allocation and production planning based on demand forecasts.
+
+**Subtasks:**
+- [ ] Create deal entry form (customer, product, quantity, price, date)
+- [ ] Add "deal planner" view for upcoming sales
+- [ ] Display current, committed, and projected stock
+- [ ] Show warning if planned deals exceed inventory
+- [ ] Allow one-click navigation to production for understock
+
+---
+
 ## Iteration 6: Customer Insights and UX Polish
-
-## Other Backlog Items
-
-### Add Type Validation to StorageService
-
-**Category:** Tech Debt  
-**Status:** Pending
-
-**Description:**  
-Introduce schema validation or type checks when loading data from localStorage via StorageService to ensure safe and expected data structure.
-
-**Subtasks:**
-- [ ] Define schema for each key
-- [ ] Add validation on loadData
-- [ ] Handle fallback for invalid or missing data
-
----
-
-### Extract Constants from straindata.js
-
-**Category:** Tech Debt  
-**Status:** Pending
-
-**Description:**  
-Improve separation of concerns by extracting seeds and ingredients from straindata.js into dedicated constants modules.
-
-**Subtasks:**
-- [ ] Create seedConstants.js
-- [ ] Create ingredientConstants.js
-- [ ] Refactor all imports across repo
-
----
-
-### Document useGameStore Usage
-
-**Category:** Docs & Tests  
-**Status:** Pending
-
-**Description:**  
-Add proper documentation for the new GameStore and useGameStore API to README or /docs folder.
-
-**Subtasks:**
-- [ ] Describe GameStore architecture
-- [ ] Write usage guide for useGameStore hook
-- [ ] Add sample component usage
-
----
-
-### Convert productionPlans to use GameStore
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Refactor the handling of productionPlans to interact directly with GameStore and no longer rely on lifted state.
-
-**Subtasks:**
-- [ ] Replace lifted state with GameStore hook
-- [ ] Persist updates directly through GameStore
-- [ ] Test for persistence consistency
-
----
-
-### Refactor SupplyManagementTab to use useGameStore
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Update SupplyManagementTab to consume and update supply data via the new GameStore structure.
-
-**Subtasks:**
-- [ ] Replace useState with useGameStore
-- [ ] Ensure real-time supply syncing
-- [ ] Test purchase interactions
-
----
-
-### Plan cards re-expand unexpectedly after update
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Fix bug where collapsing state of cards resets after plan update.
-
-**Subtasks:**
-- [ ] Reproduce scenario
-- [ ] Isolate expand/collapse logic
-- [ ] Retain expand state after updates
-
----
-
-### Resetting game state doesn’t always clear all keys
-
-**Category:** Backlog  
-**Status:** Pending
-
-**Description:**  
-Ensure full wipe of all known keys from localStorage on reset.
-
-**Subtasks:**
-- [ ] List all relevant localStorage keys
-- [ ] Ensure each is cleared on reset
-- [ ] Add fallback wipe routine
-
----
-
-
-## Vision Feature Requests
-
-### Refactor Bud Production Logic to Use Plants
-
-**Category:** Feature  
-**Status:** Pending
-
-**Description:**  
-Update the planning system to use number of plants rather than buds. Integrate soil tier, growth treatments (PGA, Speedgrow, Fertilizer), and auto-calculate yield.
-
-**Subtasks:**
-- [ ] Replace bud count input with plant count
-- [ ] Add soil tier and growth treatment options
-- [ ] Factor cost and yield changes based on selections
-
----
-
-### Split Sales and Distribution
-
-**Category:** Feature  
-**Status:** Pending
-
-**Description:**  
-Separate dealer distribution and personal sales into different flows. Enable raw drug output to inventory. Sales deducted from inventory.
-
-**Subtasks:**
-- [ ] Remove dealer distribution from planning tab
-- [ ] Add assignment UI under Crew tab
-- [ ] Log payout and amount sold by dealer
-- [ ] Track raw drugs in inventory for packaging
-
----
-
-### Implement Plant Station Management
-
-**Category:** Feature  
-**Status:** Pending
-
-**Description:**  
-Create a plant management tab showing station setups, soil tier, and usage tracking. Track which plants are used in which plans.
-
-**Subtasks:**
-- [ ] Add UI to manage buckets, lamps, soil per station
-- [ ] Track how many grows remain based on soil tier
-- [ ] Prevent reuse of busy stations
-
----
-
-### Support Harvest Step as Independent Phase
-
-**Category:** Feature  
-**Status:** Pending
-
-**Description:**  
-Introduce a harvest step per plan. Prevent inventory update until harvest is completed. Support phased harvests.
-
-**Subtasks:**
-- [ ] Add harvest button to ready plans
-- [ ] Separate raw drug allocation from grow completion
-- [ ] Log harvest yields with treatment modifiers
-
----
-
-### Mixed Packaging Logic
-
-**Category:** Feature  
-**Status:** Pending
-
-**Description:**  
-Allow mixed packaging per plan. Validate packaging rules: jars must be full (5), no leftover unfilled jars. Log required packaging in plan.
-
-**Subtasks:**
-- [ ] Split packaging allocation fields
-- [ ] Enforce jar filling constraints
-- [ ] Integrate packaging checks with supply inventory
-
----
 
 ### Add Customer Management Tab
 
@@ -585,70 +423,56 @@ Allow mixed packaging per plan. Validate packaging rules: jars must be full (5),
 **Status:** Pending
 
 **Description:**  
-Track individual customer stats: favorite effects, average price paid, quantity, unlock links. Manual unlock system for new customers/dealers.
+Introduce a customer management interface showing customer profiles, purchase behavior, unlock conditions, and assigned dealers.
 
 **Subtasks:**
-- [ ] Show customer purchase stats
-- [ ] List locked/unlocked customers with conditions
-- [ ] Enable manual unlocking from UI
+- [ ] Create tab to view all customers
+- [ ] Show favorite effects, price range, and average quantity purchased
+- [ ] Display unlock conditions and current status
+- [ ] Allow toggling customer unlocks manually
 
 ---
 
-### Build General Expenses Tracker
+### Track Most Common Personal Purchase Per Customer
 
 **Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Create an interface for logging untracked general expenses like storage purchases or gear. Show impact on profits over time.
+Track and display the most frequently purchased strain or product by each customer from player sales.
 
 **Subtasks:**
-- [ ] Add manual expense entry form
-- [ ] Differentiate from ingredient/package purchases
-- [ ] Log history by date
+- [ ] Log product sold per customer
+- [ ] Analyze frequency and determine favorite
+- [ ] Show favorite strain/effect in customer profile
 
 ---
 
-### Create Deal Planner
+### Integrate Customer When Player Logs Sales
 
 **Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Create a planner for pre-arranged customer deals. Input date, quantity, price, and product. Validate against available inventory.
+When logging a personal sale, allow the player to assign a customer. This will feed into customer stats and unlock mechanics.
 
 **Subtasks:**
-- [ ] Warn if deal exceeds inventory
-- [ ] Display 'current', 'allocated', 'remaining' stock numbers
-- [ ] Let user jump to production if shortfall
+- [ ] Add customer dropdown to personal sale logging
+- [ ] Associate sale with customer in database
+- [ ] Update customer stats and logs accordingly
 
 ---
 
-### Track Inventory Losses (e.g. Arrests)
+### Store Favourite Effects, Home, and Connections
 
 **Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Enable players to log manual inventory losses. Specify amount, reason, and date. Reflect deduction in total inventory.
+Enhance each customer profile with detailed metadata including favorite effects, home location, and unlockable dealer/supplier connections.
 
 **Subtasks:**
-- [ ] Add loss entry form
-- [ ] Mark inventory type and value lost
-- [ ] Log reason and attach timestamp
+- [ ] Add fields for favorite effects and home zone
+- [ ] Track connections that can be unlocked via the customer
+- [ ] Reflect unlock progress in UI
 
----
-
-### Encapsulate Weed Growth Logic Only for Weed
-
-**Category:** Bug  
-**Status:** Pending
-
-**Description:**  
-Ensure that growth logic using soil tiers, plant yields, and boosters only applies to drugType 'weed'.
-
-**Subtasks:**
-- [ ] Add conditional logic on drugType in planners
-- [ ] Ensure future drug types skip grow logic
-
----
