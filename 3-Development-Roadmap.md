@@ -10,6 +10,16 @@
 
 **Docs & Tests**: Improvements to documentation, manuals, or automated test coverage.
 
+## Table of Contents
+
+- [Work Categories](#work-categories)
+- [Iteration 1: Core Infrastructure + Critical Bugs](#iteration-1-core-infrastructure--critical-bugs)
+- [Iteration 2: Base Planning Setup](#iteration-2-base-planning-setup)
+- [Iteration 3: Advanced Planning Features](#iteration-3-advanced-planning-features)
+- [Iteration 4: Inventory and Distribution Overhaul](#iteration-4-inventory-and-distribution-overhaul)
+- [Iteration 5: Financial and Sales Enhancements](#iteration-5-financial-and-sales-enhancements)
+- [Iteration 6: Customer Insights and UX Polish](#iteration-6-customer-insights-and-ux-polish)
+
 ## Iteration 1: Core Infrastructure + Critical Bugs
 
 ### Convert productionPlans to use GameStore
