@@ -36,3 +36,59 @@ The system is being refactored to use centralized state management (`GameStore`)
 It supports decision-making, inventory tracking, sales planning, and gameplay strategy through interactive, data-driven interfaces.
 
 This wiki documents its architecture, systems, and development roadmap.
+
+## Contribution Workflow
+
+### Branching Strategy
+
+To maintain a clean and manageable Git history, the project will use a structured branching strategy:
+
+#### Main Branch (`main`)
+- Represents the stable, production-ready codebase.
+- All completed iterations are merged here.
+
+#### Iteration Branches (`iter/X-description`)
+- Each development cycle or iteration has its own branch.
+- Examples:
+  - `iter/1-core-setup`
+  - `iter/2-base-planning`
+  - `iter/3-advanced-features`
+
+#### Feature Branches (`iter/X-description/feature-name`)
+- For substantial features or experimental work within an iteration.
+- Examples:
+  - `iter/2-base-planning/pgr-logic`
+  - `iter/3-advanced-features/customer-analytics`
+- These should be short-lived and merged back into their parent iteration branch.
+
+#### Bugfixes and Hotfixes (`bugfix/description`, `hotfix/description`)
+- For urgent or isolated fixes.
+- Create from `main` or the relevant iteration branch.
+- Merge back into the source branch and `main` if needed.
+
+---
+
+### Pull Requests
+
+#### Target Branch
+- Feature branches can be merge into their respective iteration branches.
+- Iteration branches merge into `main` when completed.
+
+#### Review Process
+- All PRs will likely require at least one approval before merging.
+- Include clear descriptions and reference any related issues.
+
+---
+
+### Testing
+
+- Seek to test all branches locally before pushing or opening a PR to keep the repository in working order,
+
+---
+
+### Documentation
+- Summarize major iteration progress in `CHANGELOG.md`.
+- If the change affects system structure, dependencies, or external integrations, it’s worth adding a short note in CHANGELOG.md.
+- Notes are used only when necessary (e.g., complex logic or API contracts).
+
+
