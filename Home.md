@@ -83,7 +83,7 @@ To maintain a clean and manageable Git history, the project will use a structure
 
 ### Testing
 
-- Seek to test all branches locally before pushing or opening a PR to keep the repository in working order,
+- Seek to test all branches locally before pushing or opening a PR to keep the repository in working order.
 
 ---
 
