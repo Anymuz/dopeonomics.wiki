@@ -129,20 +129,20 @@ Add foundational strains (OG Kush, Sour Diesel, Blue Dream, Girl Scout Cookies) 
 
 ---
 
-### Integrate PGA Booster Logic
+### Integrate PGR Booster Logic
 
 **Category:** Feature  
 **Status:** Pending
 
 **Description:**  
-Allow optional use of PGA during grow planning to increase yield by 20%. Deduct from supplies and include in cost-per-bud calculations.
+Allow optional use of PGR during grow planning to increase yield by 20%. Deduct from supplies and include in cost-per-bud calculations.
 
 **Subtasks:**
-- [ ] Add PGA toggle to `ProductionPlanningTab`
-- [ ] Apply 20% yield boost per plant if PGA is used and available
-- [ ] Deduct 1 PGA per plant from inventory
-- [ ] Add PGA to supply list and purchase logic (cost: 30)
-- [ ] Factor PGA into cost-per-bud calculations
+- [ ] Add PGR toggle to `ProductionPlanningTab`
+- [ ] Apply 20% yield boost per plant if PGR is used and available
+- [ ] Deduct 1 PGR per plant from inventory
+- [ ] Add PGR to supply list and purchase logic (cost: 30)
+- [ ] Factor PGR into cost-per-bud calculations
 - [ ] Show yield and cost feedback in plan summary
 
 ---
