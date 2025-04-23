@@ -10,7 +10,7 @@ This page documents each major UI and logic component in the Dopeonomics applica
 - `plan`, `isExpanded`, `onToggleExpand`, `onUpdatePlan`, `onMarkAsSold`, `onRemove`, `onReproduce`
 - `drugTypes`, `dealers`, `setDailySales`, `setDealerTransactions`, `effectColors`
 **State:**
-- `usePGA`: Whether this plan uses PGA
+- `usePGR`: Whether this plan uses PGA
 **Logic:**
 - Handles yield calculation, packaging allocation, ingredient requirements
 - Triggers updates via callbacks to parent component
