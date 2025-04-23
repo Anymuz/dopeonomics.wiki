@@ -38,34 +38,33 @@ It supports decision-making, inventory tracking, sales planning, and gameplay st
 
 This wiki documents its architecture, systems, and development roadmap.
 
-## Contribution Workflow
+##  Branch Naming Convention
 
-### Branching Strategy
+To maintain a clean, understandable Git workflow, the following naming conventions are used:
 
-To maintain a clean and manageable Git history, the project will use a structured branching strategy:
+### Iteration Branches
+These branches group features and tasks according to the iteration or dev cycle:
+- `iteration-1-core-infrastructure`
+- `iteration-2-base-planning`
+- `iteration-3-advanced-features`
 
-#### Main Branch (`main`)
-- Represents the stable, production-ready codebase.
-- All completed iterations are merged here.
+Use these branches to integrate all related work for a specific iteration.
 
-#### Iteration Branches (`iteration/X-description`)
-- Each development cycle or iteration has its own branch.
-- Examples:
-  - `iteration/1-core-setup`
-  - `iteration/2-base-planning`
-  - `iteration/3-advanced-features`
+### Feature Branches (within an iteration)
+Each task or feature gets its own branch under a shared iteration label:
+- `feature/iteration-1-refactor-supply-tab`
+- `feature/iteration-1-game-store-integration`
+- `feature/iteration-2-add-pgr-booster`
+- `feature/iteration-3-create-plant-tab`
 
-#### Feature Branches (`iteration/X-description/feature-name`)
-- For substantial features or experimental work within an iteration.
-- Examples:
-  - `iteration/2-base-planning/pgr-logic`
-  - `iteration/3-advanced-features/customer-analytics`
-- These should be short-lived and merged back into their parent iteration branch.
+These branches are short-lived and should be merged back into their parent iteration branch upon completion.
 
-#### Bugfixes and Hotfixes (`bugfix/description`, `hotfix/description`)
-- For urgent or isolated fixes.
-- Create from `main` or the relevant iteration branch.
-- Merge back into the source branch and `main` if needed.
+### Bugfixes & Hotfixes
+For addressing bugs or urgent fixes:
+- `bugfix/fix-plan-card-expansion`
+- `hotfix/reset-clears-keys`
+
+Bugfixes are generally merged into the iteration branch they relate to. Hotfixes may be merged directly into `main` if they affect deployed code.
 
 ---
 
