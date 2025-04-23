@@ -8,7 +8,7 @@
 
 ## Iteration 2: Base Planning Setup
 - [ ] Add Base Strain Definitions
-- [ ] Integrate PGA Booster Logic
+- [ ] Integrate PGR Booster Logic
 - [ ] Integrate Fertilizer Logic
 - [ ] Integrate Speedgrow Logic
 - [ ] Plan cards re-expand unexpectedly after update
