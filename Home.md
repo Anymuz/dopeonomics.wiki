@@ -1,5 +1,6 @@
-## Dopeonomics Wiki
+# Dopeonomics Wiki
 
+## Introduction
 Welcome to the development wiki for **Dopeonomics**, a strategic planning interface for the game *Schedule 1* Ooriginally conceptualised and created by [Fustashon](https://github.com/fustahson-lab/dopeonomics/commits?author=fustahson), this tool is built to help players plan, track, and manage drug production cycles, inventory, sales, and financial planning.
 
 ### Developer Overview
@@ -30,7 +31,7 @@ The system is being refactored to use centralized state management (`GameStore`)
 - [Sales and Distribution Flow](./7-Sales-Distribution)
 - [Development Iterations](./8-Development-Iterations)
 
-### Project Overview
+## Project Overview
 
 **Dopeonomics** is a standalone planning and simulation tool intended for use alongside *Schedule 1*.  
 It supports decision-making, inventory tracking, sales planning, and gameplay strategy through interactive, data-driven interfaces.
@@ -47,18 +48,18 @@ To maintain a clean and manageable Git history, the project will use a structure
 - Represents the stable, production-ready codebase.
 - All completed iterations are merged here.
 
-#### Iteration Branches (`iter/X-description`)
+#### Iteration Branches (`iteration/X-description`)
 - Each development cycle or iteration has its own branch.
 - Examples:
-  - `iter/1-core-setup`
-  - `iter/2-base-planning`
-  - `iter/3-advanced-features`
+  - `iteration/1-core-setup`
+  - `iteration/2-base-planning`
+  - `iteration/3-advanced-features`
 
-#### Feature Branches (`iter/X-description/feature-name`)
+#### Feature Branches (`iteration/X-description/feature-name`)
 - For substantial features or experimental work within an iteration.
 - Examples:
-  - `iter/2-base-planning/pgr-logic`
-  - `iter/3-advanced-features/customer-analytics`
+  - `iteration/2-base-planning/pgr-logic`
+  - `iteration/3-advanced-features/customer-analytics`
 - These should be short-lived and merged back into their parent iteration branch.
 
 #### Bugfixes and Hotfixes (`bugfix/description`, `hotfix/description`)
@@ -89,6 +90,6 @@ To maintain a clean and manageable Git history, the project will use a structure
 ### Documentation
 - Summarize major iteration progress in `CHANGELOG.md`.
 - If the change affects system structure, dependencies, or external integrations, it’s worth adding a short note in CHANGELOG.md.
-- Notes are used only when necessary (e.g., complex logic or API contracts).
+- Notes are used only when necessary (e.g., complex logic or major changes to the arechtecture).
 
 
