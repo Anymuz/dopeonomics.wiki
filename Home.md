@@ -90,6 +90,6 @@ To maintain a clean and manageable Git history, the project will use a structure
 ### Documentation
 - Summarize major iteration progress in `CHANGELOG.md`.
 - If the change affects system structure, dependencies, or external integrations, it’s worth adding a short note in CHANGELOG.md.
-- Notes are used only when necessary (e.g., complex logic or major changes to the arechtecture).
+- Notes are used only when necessary (e.g., complex logic or major changes to the architecture).
 
 
