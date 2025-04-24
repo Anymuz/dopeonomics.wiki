@@ -22,6 +22,24 @@
 
 ## Iteration 1: Core Infrastructure + Critical Bugs
 
+### Migrate from CRA to Vite
+**Category:** Tech Debt  
+**Status:** In Progress
+
+**Description:**  
+Create React App (CRA) is now deprecated and no longer receiving updates. To modernize the development stack and ensure future compatibility, the project should be migrated to [Vite](https://vitejs.dev/). This will drastically improve build times, developer experience, and compatibility with newer libraries like Zustand.
+
+**Subtasks:**
+- [x] Remove `react-scripts` and CRA configs
+- [ ] Install Vite and related dependencies
+- [ ] Configure `vite.config.js` for React
+- [ ] Migrate `index.html` from CRA's `public` to Vite root
+- [ ] Update scripts in `package.json`
+- [ ] Test app boot and build compatibility
+- [ ] Commit under `iteration/1-core-infrastructure/vite-migration`
+
+---
+
 ### Convert productionPlans to use GameStore
 
 **Category:** Refactor  
