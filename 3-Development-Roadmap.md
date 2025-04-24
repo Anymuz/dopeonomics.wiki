@@ -32,8 +32,9 @@ Create React App (CRA) is now deprecated and no longer receiving updates. To mod
 **Subtasks:**
 - [x] Remove `react-scripts` and CRA configs
 - [x] Install Vite and related dependencies
-- [ ] Configure `vite.config.js` for React
-- [ ] Migrate `index.html` from CRA's `public` to Vite root
+- [x] Configure `vite.config.js` for React
+- [x] Migrate `index.html` from CRA's `public` to Vite root
+- [x]  Migrate useful components from original CRA solution
 - [ ] Update scripts in `package.json`
 - [ ] Test app boot and build compatibility
 - [ ] Commit under `iteration/1-core-infrastructure/vite-migration`
