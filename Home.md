@@ -1,7 +1,7 @@
 # Dopeonomics Wiki
 
 ## Introduction
-Welcome to the development wiki for **Dopeonomics**, a strategic planning interface for the game *Schedule 1* Ooriginally conceptualised and created by [Fustashon](https://github.com/fustahson-lab/dopeonomics/commits?author=fustahson), this tool is built to help players plan, track, and manage drug production cycles, inventory, sales, and financial planning.
+Welcome to the development wiki for **Dopeonomics**, a strategic planning interface for the game *Schedule 1* Originally conceptualized and created by [Fustashon](https://github.com/fustahson-lab/dopeonomics/commits?author=fustahson), this tool is built to help players plan, track, and manage drug production cycles, inventory, sales, and financial planning.
 
 ### Developer Overview
 
@@ -38,57 +38,45 @@ It supports decision-making, inventory tracking, sales planning, and gameplay st
 
 This wiki documents its architecture, systems, and development roadmap.
 
-##  Branch Naming Convention
+## Contribution & Workflow
 
-To maintain a clean, understandable Git workflow, the following naming conventions are used:
+### Branching Strategy
+Maintain a clean Git history using a structured branching approach:
 
-### Iteration Branches
-These branches group features and tasks according to the iteration or dev cycle:
-- `iteration-1-core-infrastructure`
-- `iteration-2-base-planning`
-- `iteration-3-advanced-features`
+- **Main Branch (`main`)**:  
+  - Always production-ready and stable.
+  - Only merge into main through Pull Requests (PRs).
 
-Use these branches to integrate all related work for a specific iteration.
+- **Iteration Branches (`iteration/{number}-{short-description}`)**:  
+  - Example: `iteration/1-core-infrastructure`
+  - Groups related work into stages or development cycles.
 
-### Feature Branches (within an iteration)
-Each task or feature gets its own branch under a shared iteration label:
-- `feature/iteration-1-refactor-supply-tab`
-- `feature/iteration-1-game-store-integration`
-- `feature/iteration-2-add-pgr-booster`
-- `feature/iteration-3-create-plant-tab`
+- **Feature/Issue Branches (`iteration/{number}-{short-description}/{feature-or-fix-name}`)**:  
+  - Example: `iteration/1-core-infrastructure/vite-rebuild`
+  - Example: `iteration/1-core-infrastructure/refactor-supply-tab`
+  - These are short-lived and tied to specific issues/tasks.
 
-These branches are short-lived and should be merged back into their parent iteration branch upon completion.
-
-### Bugfixes & Hotfixes
-For addressing bugs or urgent fixes:
-- `bugfix/fix-plan-card-expansion`
-- `hotfix/reset-clears-keys`
-
-Bugfixes are generally merged into the iteration branch they relate to. Hotfixes may be merged directly into `main` if they affect deployed code.
-
----
+- ** For addressing bugs or urgent fixes**:
+  - `bugfix/fix-plan-card-expansion`
+  - `hotfix/reset-clears-keys`
 
 ### Pull Requests
-
-#### Target Branch
-- Feature branches can be merge into their respective iteration branches.
-- Iteration branches merge into `main` when completed.
-
-#### Review Process
-- All PRs will likely require at least one approval before merging.
-- Include clear descriptions and reference any related issues.
-
----
+- **Always create a Pull Request (PR)** when merging into `main`.
+- Link PRs to the corresponding project issue.
+- Small PRs are preferred (they're easier to review).
+- PRs require a self-review before merging.
 
 ### Testing
+- Test features manually before pushing branches.
+- Any future automated tests will be added here.
 
-- Test all branches locally before pushing or opening a PR to keep the repository in working order.
-
----
+### Deployment
+- Only code in `main` is considered deployable.
+- Iteration branches and feature branches are for active development.
 
 ### Documentation
-- Summarize major iteration progress in `CHANGELOG.md`.
-- If the change affects system structure, dependencies, or external integrations, it’s worth adding a short note in CHANGELOG.md.
-- Notes are used only when necessary (e.g., complex logic or major changes to the architecture).
+- Significant features/changes must update related docs if necessary.
+- Add notes or changes to `CHANGELOG.md` at the end of an iteration.
 
+---
 
