@@ -47,8 +47,8 @@ Maintain a clean Git history using a structured branching approach:
   - Always production-ready and stable.
   - Only merge into main through Pull Requests (PRs).
 
-- **Iteration Branches (`iteration/{number}-{short-description}`)**:  
-  - Example: `iteration/1-core-infrastructure`
+- **Iteration Branches (`iteration/{number}-{short-description}-main`)**:  
+  - Example: `iteration/1-core-infrastructure-main`
   - Groups related work into stages or development cycles.
 
 - **Feature/Issue Branches (`iteration/{number}-{short-description}/{feature-or-fix-name}`)**:  
@@ -61,10 +61,11 @@ Maintain a clean Git history using a structured branching approach:
   - `hotfix/reset-clears-keys`
 
 ### Pull Requests
-- **Always create a Pull Request (PR)** when merging into `main`.
+- **Always create a Pull Request (PR)** when merging into `iteration/{number}-{short-description}-main`.
 - Link PRs to the corresponding project issue.
 - Small PRs are preferred (they're easier to review).
 - PRs require a self-review before merging.
+- Only once an iteration is fully complete make a PR to merge `iteration/{number}-{short-description}-main` into main.
 
 ### Testing
 - Test features manually before pushing branches.
