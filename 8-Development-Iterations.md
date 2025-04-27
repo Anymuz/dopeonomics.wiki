@@ -1,4 +1,5 @@
 ## Iteration 1: Core Infrastructure + Critical Bugs
+- [x] Migrate from Create React App to Vite
 - [ ] Convert productionPlans to use GameStore
 - [ ] Refactor SupplyManagementTab to use useGameStore
 - [ ] Document custom useGameStore usage in README
