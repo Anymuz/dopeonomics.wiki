@@ -24,7 +24,7 @@
 
 ### Migrate from CRA to Vite
 **Category:** Tech Debt  
-**Status:** In Progress
+**Status:** Completed
 
 **Description:**  
 Create React App (CRA) is now deprecated and no longer receiving updates. To modernize the development stack and ensure future compatibility, the project should be migrated to [Vite](https://vitejs.dev/). This will drastically improve build times, developer experience, and compatibility with newer libraries like Zustand.
@@ -35,9 +35,9 @@ Create React App (CRA) is now deprecated and no longer receiving updates. To mod
 - [x] Configure `vite.config.js` for React
 - [x] Migrate `index.html` from CRA's `public` to Vite root
 - [x]  Migrate useful components from original CRA solution
-- [ ] Update scripts in `package.json`
-- [ ] Test app boot and build compatibility
-- [ ] Commit under `iteration/1-core-infrastructure/vite-migration`
+- [x] Update scripts in `package.json`
+- [x] Test app boot and build compatibility
+- [x] Commit under `iteration/1-core-infrastructure/vite-migration`
 
 ---
 
