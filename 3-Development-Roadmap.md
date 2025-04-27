@@ -44,14 +44,14 @@ Create React App (CRA) is now deprecated and no longer receiving updates. To mod
 ### Convert productionPlans to use GameStore
 
 **Category:** Refactor  
-**Status:** Pending
+**Status:** In Progress
 
 **Description:**  
 Refactor the handling of `productionPlans` to interact directly with `GameStore` and no longer rely on lifted state.
 
 **Subtasks:**
-- [ ] Replace lifted state with GameStore hook
-- [ ] Persist updates directly through GameStore
+- [x] Replace lifted state with GameStore hook
+- [x] Persist updates directly through GameStore
 - [ ] Test for persistence consistency
 
 ---
@@ -59,13 +59,13 @@ Refactor the handling of `productionPlans` to interact directly with `GameStore`
 ### Refactor SupplyManagementTab to use useGameStore
 
 **Category:** Refactor  
-**Status:** Pending
+**Status:** In Progress
 
 **Description:**  
 Update `SupplyManagementTab` to consume and update supply data via the new `GameStore` structure.
 
 **Subtasks:**
-- [ ] Replace `useState` with `useGameStore`
+- [x] Replace `useState` with `useGameStore`
 - [ ] Ensure real-time supply syncing
 - [ ] Test purchase interactions
 
