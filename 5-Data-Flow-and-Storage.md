@@ -1,5 +1,7 @@
 This page maps where data is stored and how it's passed between components and persistence.
 
+**Redundant with new Zustand implementation and design**
+
 ## Inputs
 
 - User creates/edit strains via `StrainCreator.js`
