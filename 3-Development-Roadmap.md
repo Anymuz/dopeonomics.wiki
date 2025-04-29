@@ -21,6 +21,7 @@
 - [Iteration 6: Customer Insights and UX Polish](#iteration-6-customer-insights-and-ux-polish)
 
 ## Iteration 1: Core Infrastructure + Critical Bugs
+(todo: Add latest issues both done and ongoing)
 
 ### Migrate from CRA to Vite
 **Category:** Tech Debt  
