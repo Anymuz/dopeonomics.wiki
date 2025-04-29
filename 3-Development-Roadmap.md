@@ -52,7 +52,7 @@ Refactor the handling of `productionPlans` to interact directly with `GameStore`
 **Subtasks:**
 - [x] Replace lifted state with GameStore hook
 - [x] Persist updates directly through GameStore
-- [ ] Test for persistence consistency
+- [x] Test for persistence consistency
 
 ---
 
@@ -66,8 +66,8 @@ Update `SupplyManagementTab` to consume and update supply data via the new `Game
 
 **Subtasks:**
 - [x] Replace `useState` with `useGameStore`
-- [ ] Ensure real-time supply syncing
-- [ ] Test purchase interactions
+- [x] Ensure real-time supply syncing
+- [x] Test purchase interactions
 
 ---
 
