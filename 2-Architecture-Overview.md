@@ -1,5 +1,7 @@
 Dopeonomics is a modular React-based game designed to simulate underground economic planning. It uses local state and localStorage for persistence, moving toward a centralized global store architecture (`GameStore`).
 
+#### Redundant with newest changes - needs replacement
+
 ---
 
 ## Project Structure
