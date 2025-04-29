@@ -1,7 +1,8 @@
 ## Iteration 1: Core Infrastructure + Critical Bugs
+(todo: Add additional items)
 - [x] Migrate from Create React App to Vite
-- [ ] Convert productionPlans to use GameStore
-- [ ] Refactor SupplyManagementTab to use useGameStore
+- [x] Convert productionPlans to use GameStore
+- [x] Refactor SupplyManagementTab to use useGameStore
 - [ ] Document custom useGameStore usage in README
 - [ ] Add type validation to StorageService
 - [ ] Extract seed and ingredient constants from straindata.js
